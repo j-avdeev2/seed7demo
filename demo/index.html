@@ -7,18 +7,6 @@
     <h1>Seed7 WASM panic demo</h1>
     <pre id="out">Loading…</pre>
 
-    <script type="module">
-      // If panic.js already does the WASM loading, just import it:
-      import "./panic.js";
-
-      // If you need to load the WASM yourself from JS, use:
-      // const wasmUrl = new URL("./panic.wasm", import.meta.url);
-      // const { instance } = await WebAssembly.instantiateStreaming(fetch(wasmUrl))
-      //   .catch(async () => {
-      //     const bytes = await (await fetch(wasmUrl)).arrayBuffer();
-      //     return WebAssembly.instantiate(bytes);
-      //   });
-      // document.getElementById("out").textContent = "WASM loaded";
-    </script>
+    <script src="./panic.js"></script>
   </body>
 </html>
