@@ -153,13 +153,13 @@ if (typeof document !== "undefined") {
     queryString = programPath.substring(questionMarkPos + 1);
     programPath = programPath.substring(0, questionMarkPos);
   }
-  let arguments = queryString.split("&");
-  for (let i = 0; i < arguments.length; i++) {
-    arguments[i] = decodeURIComponent(arguments[i]);
+  let moduleArguments = queryString.split("&");
+  for (let i = 0; i < moduleArguments.length; i++) {
+    moduleArguments[i] = decodeURIComponent(moduleArguments[i]);
   }
   var Module = {
     "thisProgram": programPath,
-    "arguments": arguments
+    "arguments": moduleArguments
   };
 } else if (typeof Module !== "undefined") {}
 
